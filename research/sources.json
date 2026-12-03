@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "照月",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "12:00-14:00, 17:00-20:00",
+      "火曜日の営業時間": "12:00-14:00, 17:00-20:00",
+      "水曜日の営業時間": "12:00-14:00, 17:00-20:00",
+      "木曜日の営業時間": "12:00-14:00, 17:00-20:00",
+      "金曜日の営業時間": "12:00-14:00, 17:00-20:00",
+      "土曜日の営業時間": "12:00-14:00, 17:00-20:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=6378055422619906023"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=6378055422619906023",
+    "https://shogetsu.kyoto/",
+    "https://www.tablecheck.com/ja/shogetsu/reserve/message"
+  ],
+  "photoSource": {
+    "folder": "1sQ2ehF20XPdDOjjZz83lUkpiUGoxkeQ7",
+    "hero": {
+      "driveId": "1EqCndwi5eLl2y2cOaiOrWj6NfR5Rh8_m",
+      "title": "FBB12DB8-B566-435C-A1D0-0C3ED248DA98.jpeg",
+      "width": 1400,
+      "height": 788
+    },
+    "detail": {
+      "driveId": "1dKyGbS3EzNzrYrSHv3z1kSkbqVHIulp8",
+      "title": "FAEF738D-A191-4E48-9D3C-B44295D97251.jpeg",
+      "width": 1400,
+      "height": 788
+    }
+  },
+  "omissions": [
+    "子供サービス詳細は公式本文の直接確認が不足するため省略。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
